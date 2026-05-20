@@ -1,20 +1,72 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+CodeAlpha_LanguageTranslationTool
 
-# Run and deploy your AI Studio app
+A Language Translation Tool developed using Python and Flask that translates text from one language to another using the Google Translate API.
 
-This contains everything you need to run your app locally.
+🚀 Features
+Translate text between multiple languages
+Simple and user-friendly interface
+Fast real-time translation
+Supports many global languages
+Lightweight and beginner-friendly project
+🛠️ Technologies Used
+Python
+Flask
+Googletrans API
+HTML/CSS
+📂 Project Structure
+CodeAlpha_LanguageTranslationTool/
+│
+├── app.py
+├── requirements.txt
+│
+├── templates/
+│   └── index.html
+│
+└── README.md
+⚙️ Installation
+1️⃣ Clone Repository
+git clone https://github.com/your-username/CodeAlpha_LanguageTranslationTool.git
+2️⃣ Open Project Folder
+cd CodeAlpha_LanguageTranslationTool
+3️⃣ Install Required Libraries
+pip install -r requirements.txt
+▶️ Run the Project
+python app.py
 
-View your app in AI Studio: https://ai.studio/apps/1eed11a8-878b-46da-b888-6cf6ba30b2f4
+Open browser and visit:
 
-## Run Locally
+http://127.0.0.1:5000
+🌍 Supported Languages
+English
+Hindi
+French
+Spanish
+German
+Tamil
+Telugu
+Japanese
+Chinese
+And many more
+🧠 How It Works
+User enters text
+Selects source language
+Selects target language
+Google Translate API processes translation
+Translated text is displayed instantly
+📦 Requirements
+flask
+googletrans==4.0.0-rc1
+🔥 Future Improvements
+Voice translation
+Speech-to-text
+Dark mode UI
+File translation
+Language auto-detection
+Translation history
+👨‍💻 Author
 
-**Prerequisites:**  Node.js
+Developed as part of the CodeAlpha Internship Program.
 
+📜 License
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+This project is open-source and free to use for educational purposes.
